@@ -1,0 +1,12 @@
+# 敏感信息
+*.key
+*.pem
+*.env
+auth.json
+*.secret
+
+# 系统文件
+*.swp
+*.swo
+*~
+.DS_Store
